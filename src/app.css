@@ -76,6 +76,9 @@ h2, h3 { scroll-margin-top: 24px; }
 p { margin: 0 0 12px; color: var(--text-soft); }
 .prose { max-width: 610px; }
 .prose p { font-size: 16px; line-height: 1.8; margin-bottom: 18px; }
+.prose ul:not(.project-links) { padding-left: 20px; margin: 0 0 18px; color: var(--text-soft); }
+.prose ul:not(.project-links) li { font-size: 16px; line-height: 1.8; }
+.prose strong { color: var(--text); font-weight: 560; }
 .prose a, .text-link { color: var(--text); text-decoration: underline; text-decoration-color: var(--border-strong); text-underline-offset: 4px; }
 .prose a:hover, .text-link:hover { color: var(--accent); }
 .page-intro { margin-bottom: 25px; }
@@ -83,7 +86,7 @@ p { margin: 0 0 12px; color: var(--text-soft); }
 .project { display: block; padding: 16px 18px; }
 .project:hover { background: var(--surface-hover); }
 .project + .project, .tool-row + .tool-row { border-top: 1px solid var(--border); }
-.project-title { display: flex; gap: 9px; align-items: center; }
+.project-title { display: flex; flex-wrap: wrap; gap: 9px; align-items: center; }
 .project-title h2 { font-size: 15px; margin: 0; }
 .project-title > svg { margin-left: auto; color: var(--text-faint); flex-shrink: 0; }
 .badge { font-size: 10px; line-height: 1.7; padding: 0 6px; border: 1px solid var(--border-strong); border-radius: 4px; color: var(--text-soft); }
