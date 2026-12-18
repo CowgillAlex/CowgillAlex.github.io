@@ -94,6 +94,16 @@ p { margin: 0 0 12px; color: var(--text-soft); }
 .project-links { display: flex; flex-wrap: wrap; gap: 12px 24px; list-style: none; padding: 0; margin: 0; }
 .project-links a { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; }
 .project p { font-size: 13px; margin: 5px 0 0; }
+.section-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; max-width: 760px; margin-top: 32px; }
+.section-card { display: block; padding: 18px; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; }
+.section-card:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+.section-card-title { display: flex; gap: 9px; align-items: center; }
+.section-card-name { font-size: 15px; font-weight: 560; color: var(--text); }
+.section-card-title > svg { color: var(--accent); flex-shrink: 0; }
+.section-card-title > svg:last-child { margin-left: auto; color: var(--text-faint); }
+.section-card p { font-size: 13px; margin: 8px 0 0; color: var(--text-soft); }
+.section-cards-products { margin-top: 0; }
+.section-card-logo { flex-shrink: 0; }
 .tool-row { padding: 17px 18px; }
 .tool-row h2 { font-size: 14px; margin: 0 0 4px; }
 .tool-row h2 a { display: flex; justify-content: space-between; align-items: center; }

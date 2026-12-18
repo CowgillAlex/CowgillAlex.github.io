@@ -23,7 +23,7 @@
 	const presets = [60, 120, 300, 600, 1800, 3600];
 </script>
 <svelte:head><title>Tools · Alex Cowgill</title></svelte:head>
-<h1>Tools</h1><p class="page-intro">Small utilities I made for my own use. Help yourself.</p>
+<h1>Tools</h1><p class="page-intro">Small utilities I made for my own use.</p>
 <div class="project-list">
 	<div class="tool-row"><h2><a href="/tools/timer/">Countdown timers<ArrowRightIcon size={16} aria-hidden="true" /></a></h2><p>Simple timers that start when you open a preset.</p><div class="presets">{#each presets as seconds}<a href={'/tools/timer/?seconds=' + seconds}>{seconds === 3600 ? '1 hour' : seconds / 60 + (seconds === 60 ? ' minute' : ' minutes')}</a>{/each}</div></div>
 	{#each tools as tool}<div class="tool-row"><h2><a href={tool.href}>{tool.name}<ArrowRightIcon size={16} aria-hidden="true" /></a></h2><p>{tool.description}</p></div>{/each}
